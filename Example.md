@@ -32,7 +32,7 @@ Now that we're done with setting up and modifying the profile, we can register i
 
 ### Step 4: Results
 
-![The image shows that wheat grows only on light-level 13, which corelates with the profile we created](https://i.imgur.com/8SajPzg.gif)
+![The image shows that wheat grows only on light-level 13, which corelates with the profile we created](https://i.imgur.com/SvJ0prx.gif)
 
 
 ### Summary (try this at home!):
