@@ -15,6 +15,9 @@ someProfile.minLight(12);
 This profile will deny the block to grow if its light-level is below 12.
 It will allow the block to grow once its light-level will be **at least** 12 **or higher**.
 
+
+
+
 ### maxLight
 `maxLight(int: max)` is a chaining-method and sets the maximum-allowed light-level the block must have in order to grow.
 
