@@ -5,7 +5,7 @@ As it stands, the `ABasegrowthProfile`-class offers the following endpoints:
 
 
 ### minLight
-`minLight(int: min)` is a chaining-method and sets the minimum-required light-level the block must have in order to grow.
+`minLight(int: min)` is a [chaining-method](https://en.wikipedia.org/wiki/Method_chaining) and sets the minimum-required light-level the block must have in order to grow.
 
 If the block has a light-level **equal to** or **above** the level of `min`, it will grow.
 If the block has a light-level which is **below** this level, the block will not grow.
@@ -22,7 +22,7 @@ It will allow the block to grow once its light-level will be **at least** 12 **o
 ***
 
 ### maxLight
-`maxLight(int: max)` is a chaining-method and sets the maximum-allowed light-level the block must have in order to grow.
+`maxLight(int: max)` is a [chaining-method](https://en.wikipedia.org/wiki/Method_chaining) and sets the maximum-allowed light-level the block must have in order to grow.
 
 If the block has a light-level **equal to** or **below** the level of `max`, it will grow.
 If the block has a light-level which is **above** this level, the block will not grow.
@@ -39,7 +39,7 @@ It will allow the block to grow once its light-level will be between 0 and 12.
 ***
 
 ### exactLight
-`exactLight(int: exact)` is a chaining-method and sets the minimum- and maximum allowed light-level the block must have in order to grow.
+`exactLight(int: exact)` is a [chaining-method](https://en.wikipedia.org/wiki/Method_chaining) and sets the minimum- and maximum allowed light-level the block must have in order to grow.
 
 If the block has a light-level which is **equal** to `exact`, it will grow.
 If the block has a light-level which is **not equal** to `exact`, it will **not** grow.
@@ -56,10 +56,10 @@ It will allow the block to grow once its light-level will be **exactly** 12.
 ***
 
 ### whitelistBiome
-`whitelistBiome(Biome...: biomes)` is a chaining-method and sets the biomes out of which the block needs one to have in order to grow.
+`whitelistBiome(Biome...: biomes)` is a [chaining-method](https://en.wikipedia.org/wiki/Method_chaining) and sets the biomes out of which the block needs one to have in order to grow.
 
-If the block's biome is **not** part of the `biomes`-vararg, it will **not** grow.
-If the block's biome **is** part of the `biomes`-vararg, it **will** grow.
+If the block's biome is **not** part of the `biomes`-[vararg](https://www.geeksforgeeks.org/variable-arguments-varargs-in-java/), it will **not** grow.
+If the block's biome **is** part of the `biomes`-[vararg](https://www.geeksforgeeks.org/variable-arguments-varargs-in-java/), it **will** grow.
 
 **Example:**
 
