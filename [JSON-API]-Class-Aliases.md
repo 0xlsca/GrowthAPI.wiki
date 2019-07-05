@@ -8,7 +8,7 @@ Because each definition has a Java-class as a target, the class has to be identi
 
 It also decouples the knowledge of a mod's inner workings (specifically the class names and locations) and helps API-users with keeping their focus on the definition of behavior.
 
-For these reasons, the AliasManager has been introduced, which holds mappings between strings (aliases) and IGrowable instances.
+For these reasons, the AliasManager has been introduced, which holds mappings between strings (aliases) and Block instances.
 
 Mod authors are encouraged to register their crops in the AliasManager of the currently present JSONParser.
 
@@ -16,4 +16,4 @@ _For future updates, an API-endpoint is planned which shall enable consumers to 
 
 ## Registering aliases
 
-For registering aliases, the methods `registerAlias(String, Class<? extends IGrowable>)` and `forceRegisterAlias(String, Class<? extends IGrowable>)` have been introduced in the `AliasManager` interface.
+For registering aliases, the methods `registerAlias(String, Class<? extends Block>)` and `forceRegisterAlias(String, Class<? extends Block>)` have been introduced in the `AliasManager` interface.
